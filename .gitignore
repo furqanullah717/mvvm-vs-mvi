@@ -1,4 +1,5 @@
 # Gradle files
+/.idea/
 .gradle/
 build/
 
@@ -32,4 +33,4 @@ google-services.json
 
 # Android Profiling
 *.hprof
-/.idea/
+
