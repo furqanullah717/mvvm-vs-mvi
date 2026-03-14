@@ -1,4 +1,4 @@
-package com.codewithfk.newsfeed.ui.components
+package com.codewithfk.newsfeed.presentation.ui.components
 
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.animateFloatAsState
@@ -24,7 +24,7 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import coil.compose.SubcomposeAsyncImage
-import com.codewithfk.newsfeed.model.Article
+import com.codewithfk.newsfeed.domain.model.Article
 
 @Composable
 fun ArticleCard(

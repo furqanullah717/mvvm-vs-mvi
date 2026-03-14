@@ -1,6 +1,6 @@
-package com.codewithfk.newsfeed.datasource
+package com.codewithfk.newsfeed.data.datasource
 
-import com.codewithfk.newsfeed.model.Article
+import com.codewithfk.newsfeed.domain.model.Article
 import kotlinx.coroutines.delay
 
 class FakeArticleDataSource {

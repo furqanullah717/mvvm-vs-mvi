@@ -1,4 +1,4 @@
-package com.codewithfk.newsfeed.model
+package com.codewithfk.newsfeed.domain.model
 
 data class Article(
     val id: String,

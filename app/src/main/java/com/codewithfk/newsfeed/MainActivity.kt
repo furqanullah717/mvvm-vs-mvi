@@ -4,10 +4,8 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.ui.Modifier
-import com.codewithfk.newsfeed.ui.screens.NewsScreenContent
-import com.codewithfk.newsfeed.ui.theme.NewsFeedTheme
+import com.codewithfk.newsfeed.presentation.combined.NewsScreen
+import com.codewithfk.newsfeed.presentation.ui.theme.NewsFeedTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -15,20 +13,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             NewsFeedTheme {
-                NewsScreenContent(
-                    articles = null,
-                    isLoading = true,
-                    error = null,
-                    searchQuery = "",
-                    selectedCategory = "All",
-                    isShowingBookmarks = false,
-                    onSearchQueryChange = {},
-                    onCategorySelected = {},
-                    onBookmarkClick = {},
-                    onToggleBookmarkFilter = {},
-                    onRetry = {},
-                    modifier = Modifier.fillMaxSize()
-                )
+                NewsScreen()
             }
         }
     }

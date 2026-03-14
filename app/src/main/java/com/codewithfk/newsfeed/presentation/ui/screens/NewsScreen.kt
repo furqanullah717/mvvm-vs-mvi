@@ -1,4 +1,4 @@
-package com.codewithfk.newsfeed.ui.screens
+package com.codewithfk.newsfeed.presentation.ui.screens
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
@@ -11,8 +11,13 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.codewithfk.newsfeed.model.Article
-import com.codewithfk.newsfeed.ui.components.*
+import com.codewithfk.newsfeed.domain.model.Article
+import com.codewithfk.newsfeed.presentation.ui.components.ArticleCard
+import com.codewithfk.newsfeed.presentation.ui.components.CategoryChip
+import com.codewithfk.newsfeed.presentation.ui.components.EmptyBookmarksScreen
+import com.codewithfk.newsfeed.presentation.ui.components.ErrorScreen
+import com.codewithfk.newsfeed.presentation.ui.components.LoadingScreen
+import com.codewithfk.newsfeed.presentation.ui.components.NewsSearchBar
 
 val ALL_CATEGORIES = listOf("All", "Tech", "Android", "Architecture", "KMP", "Tools", "News", "Tutorial")
 

@@ -1,4 +1,4 @@
-package com.codewithfk.newsfeed.ui.theme
+package com.codewithfk.newsfeed.presentation.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

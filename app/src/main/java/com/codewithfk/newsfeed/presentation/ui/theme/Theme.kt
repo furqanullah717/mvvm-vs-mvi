@@ -1,4 +1,4 @@
-package com.codewithfk.newsfeed.ui.theme
+package com.codewithfk.newsfeed.presentation.ui.theme
 
 import android.app.Activity
 import android.os.Build
